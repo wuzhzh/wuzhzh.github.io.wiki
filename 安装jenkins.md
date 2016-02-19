@@ -1,0 +1,1 @@
+参考官方文档https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Red+Hat+distributions
