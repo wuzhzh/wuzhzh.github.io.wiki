@@ -1,0 +1,3 @@
+参考官方文档https://about.gitlab.com/downloads/#centos6，
+GitLab 的安装包和源码在国内下载非常困难，可以使用清华大学的镜像
+http://mirror.tuna.tsinghua.edu.cn/help/gitlab-ce/
